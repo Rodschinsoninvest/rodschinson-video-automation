@@ -3,7 +3,7 @@
 # max_part_size → multipart uploads 413 with "Upload too large or malformed".)
 fastapi==0.135.2
 uvicorn[standard]==0.42.0
-python-multipart==0.0.22
+python-multipart==0.0.31
 pydantic==2.12.5
 httpx==0.28.1
 
